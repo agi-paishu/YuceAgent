@@ -1,0 +1,14 @@
+{
+  "version": "1.0.6",
+  "appName": "语策Agent",
+  "shortName": "语策Agent",
+  "aiAssistantName": "语策Agent AI",
+  "productName": "语策Agent",
+  "windowTitle": "语策Agent - AI 电商图片工作台",
+  "htmlTitle": "语策Agent - 电商生图引擎",
+  "description": "语策Agent - AI 电商图片工作台",
+  "outputFolderName": "语策Agent输出",
+  "storagePrefix": "guanghe-community",
+  "bundleIdentifier": "com.guanghe.community",
+  "binaryName": "guang"
+}

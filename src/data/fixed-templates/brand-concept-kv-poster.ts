@@ -1,0 +1,121 @@
+import type { FixedTemplateDefinition } from './types';
+
+const SMART_OPTION = '智能';
+const CUSTOM_OPTION = '自定义';
+
+export const brandConceptKvPosterTemplate: FixedTemplateDefinition = {
+  id: 'brand-concept-kv-poster',
+  mode: 'fixed-brand-concept-kv-poster',
+  name: '品牌概念KV海报',
+  icon: '◈',
+  category: '海报',
+  purpose: 'poster',
+  productCategory: 'general',
+  thumbnail: {
+    title: 'KV',
+    subtitle: 'Brand concept',
+    tone: 'dark',
+    layout: 'poster',
+  },
+  description: '品牌灵感概念KV海报，适合品牌提案、社媒概念视觉、活动主视觉和商业广告练习稿。',
+  supportsSmartExtract: true,
+  fields: [
+    {
+      key: 'brandName',
+      label: '品牌名称',
+      type: 'text',
+      required: true,
+      placeholder: '例如：Apple / Nike / Starbucks / Dior / 元气森林',
+    },
+    {
+      key: 'heroProduct',
+      label: '主推产品',
+      type: 'text',
+      required: true,
+      placeholder: '例如：手机 / 跑鞋 / 咖啡杯 / 香水 / 气泡水 / 护肤精华',
+    },
+    {
+      key: 'targetAudience',
+      label: '目标人群',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '年轻消费者', '高端商务人群', '运动潮流人群', '女性消费人群', '城市生活方式人群', CUSTOM_OPTION],
+    },
+    {
+      key: 'kvType',
+      label: 'KV类型',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '产品英雄KV', '品牌情绪KV', '强口号KV', '人物场景KV', '超现实概念KV', CUSTOM_OPTION],
+    },
+    {
+      key: 'platformUse',
+      label: '平台用途',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '小红书封面', '社交媒体海报', '公众号封面', '品牌提案页', '视觉练习稿', CUSTOM_OPTION],
+    },
+    {
+      key: 'brandVisualStyle',
+      label: '品牌视觉方向',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '真实品牌灵感', '高级极简', '运动冲击', '美妆精致', '奢华克制', '潮流图形', CUSTOM_OPTION],
+    },
+    {
+      key: 'productDisplayStyle',
+      label: '产品展示方式',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '产品英雄展示', '品牌情绪展示', '人物互动展示', '场景化展示', '超现实概念展示', CUSTOM_OPTION],
+    },
+    {
+      key: 'layoutStyle',
+      label: '画面结构',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '品牌Logo上方', '产品居中主视觉', '大留白KV', '人物产品同框', '强口号排版', CUSTOM_OPTION],
+    },
+    {
+      key: 'colorStrategy',
+      label: '色彩策略',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '贴近品牌代表色', '高级低饱和', '强对比品牌色', '明亮社媒色彩', '暗调奢华质感', CUSTOM_OPTION],
+    },
+    {
+      key: 'sceneMood',
+      label: '场景氛围',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '极简摄影棚', '真实生活方式', '超现实品牌空间', '产品英雄舞台', '人物场景广告', CUSTOM_OPTION],
+    },
+    {
+      key: 'brandMarkStyle',
+      label: '品牌标识',
+      type: 'select',
+      default: '使用品牌名称文字',
+      options: ['无文字', '使用品牌名称文字', SMART_OPTION, CUSTOM_OPTION],
+    },
+    {
+      key: 'sloganText',
+      label: '广告语',
+      type: 'select',
+      default: '智能原创短句',
+      options: ['智能原创短句', '无文字', CUSTOM_OPTION],
+    },
+    {
+      key: 'lightingStyle',
+      label: '光影风格',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '商业广告棚拍', '电影感光影', '高级柔光', '强轮廓光', '自然生活光', CUSTOM_OPTION],
+    },
+    {
+      key: 'extraRequirement',
+      label: '补充要求',
+      type: 'textarea',
+      placeholder: '可选，例如：参考图作为色彩参考，不要官方复刻，不要中文乱码，整体更像概念提案',
+    },
+  ],
+};

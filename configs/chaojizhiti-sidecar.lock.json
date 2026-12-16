@@ -1,0 +1,41 @@
+{
+  "product": "chaojizhiti",
+  "upstreamRepository": "https://github.com/thClaws/thClaws",
+  "upstreamBinaryName": "thclaws",
+  "version": "v0.97.0",
+  "commit": "b60a92290cdc7a5683a206533258107adcf41ce0",
+  "source": {
+    "archive": "thClaws-b60a92290cdc7a5683a206533258107adcf41ce0.tar.gz",
+    "url": "https://github.com/thClaws/thClaws/archive/b60a92290cdc7a5683a206533258107adcf41ce0.tar.gz",
+    "sha256": "96c771194a84f798044dfe8fb6339ab4c9c8e37d4bc9eaec91263151324df44b"
+  },
+  "fork": {
+    "patch": "patches/chaojizhiti-sidecar-b60a922.patch",
+    "patchSha256": "04ff11448b848bb19ec6ee8f73f1b7b8dfd463b097531279227531c4f0fe6833",
+    "binarySha256": {
+      "chaojizhiti-x86_64-pc-windows-msvc.exe": "9ed09c0d66e5b36bb20835f2010edc514e749f899e9f12ba6f8e35f5bba2715c",
+      "chaojizhiti-aarch64-apple-darwin": "13597ec12cfb95499a79d1996cb9391791c4d0b3f1082c15c4d677c999f6fa7b"
+    },
+    "capabilityFlag": "--chaojizhiti-capabilities",
+    "capabilitySchema": 1,
+    "capabilityId": "chaojizhiti-runtime-roots-v1"
+  },
+  "assets": {
+    "x86_64-pc-windows-msvc": {
+      "archive": "thclaws-v0.97.0-x86_64-pc-windows-msvc.zip",
+      "sha256": "5e7733e9346ea80aca46e1c3084379c6677be146ddaa6c14d7fe2ed300b3c20c"
+    },
+    "aarch64-pc-windows-msvc": {
+      "archive": "thclaws-v0.97.0-aarch64-pc-windows-msvc.zip",
+      "sha256": "415a20c6522768f39bbbc5a08dacbb46e34966a67b4ab6a8d1ef524c5202ae71"
+    },
+    "aarch64-apple-darwin": {
+      "archive": "thclaws-v0.97.0-aarch64-apple-darwin.tar.gz",
+      "sha256": "5354ff6ca0aac7406450b9a371352d6f25851412a0204169ae171b1af4ed09f8"
+    },
+    "x86_64-apple-darwin": {
+      "archive": "thclaws-v0.97.0-x86_64-apple-darwin.tar.gz",
+      "sha256": "0fb073792171635f909dddc435714f8ed2520a0864b26c28641ff1c5c820030d"
+    }
+  }
+}

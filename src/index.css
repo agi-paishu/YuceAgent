@@ -1,0 +1,144 @@
+@import './themes/index.css';
+@import "tailwindcss";
+
+@layer components {
+  .agent-input {
+    @apply w-full rounded-btn border-line border-border-line/20 bg-bg-base/65 px-3 py-2 text-xs text-text-main/85 outline-none transition-colors focus:border-primary/45;
+  }
+
+  .agent-textarea {
+    @apply w-full resize-y rounded-btn border-line border-border-line/20 bg-bg-base/65 px-3 py-2 text-xs leading-relaxed text-text-main/85 outline-none transition-colors focus:border-primary/45;
+  }
+
+  .agent-primary-button {
+    @apply rounded-btn border-line border-primary/35 bg-primary/15 px-3 py-2 text-xs font-black text-primary transition-colors hover:bg-primary/25 disabled:cursor-not-allowed disabled:opacity-40;
+  }
+
+  .agent-secondary-button {
+    @apply rounded-btn border-line border-border-line/20 bg-bg-input px-3 py-2 text-xs font-bold text-text-main/60 transition-colors hover:border-primary/35 hover:text-primary disabled:cursor-not-allowed disabled:opacity-40;
+  }
+}
+@config "../tailwind.config.js";
+
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background-color: rgb(var(--color-bg-base));
+  transition: background-color 0.5s ease;
+}
+
+.react-flow__edge.workflow-edge path.react-flow__edge-path {
+  transition: stroke 160ms ease, stroke-width 160ms ease, filter 160ms ease;
+}
+
+.react-flow__edge.workflow-edge.selected path.react-flow__edge-path,
+.react-flow__edge.workflow-edge:focus path.react-flow__edge-path {
+  stroke: rgb(var(--color-secondary) / 0.98) !important;
+  stroke-width: 5 !important;
+  filter: drop-shadow(0 0 8px rgb(var(--color-secondary) / 0.74));
+}
+
+.react-flow__edge.workflow-edge.selected .react-flow__edge-interaction {
+  stroke-width: 28;
+}
+
+html[lang] #root button,
+html[lang] #root label,
+html[lang] #root select,
+html[lang] #root input,
+html[lang] #root textarea {
+  min-width: 0;
+  max-width: 100%;
+}
+
+html[lang] #root button {
+  line-height: inherit;
+}
+
+html[lang] #root select {
+  text-overflow: ellipsis;
+}
+
+html[dir='rtl'] body,
+html[dir='rtl'] #root {
+  direction: ltr;
+}
+
+html[dir='rtl'] #root input,
+html[dir='rtl'] #root textarea,
+html[dir='rtl'] #root select {
+  text-align: start;
+}
+
+@layer components {
+  .ui-readable {
+    font-family: var(--ui-font-family);
+    letter-spacing: var(--ui-letter-normal);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .ui-text-micro {
+    font-size: var(--ui-text-micro);
+    line-height: var(--ui-line-tight);
+    letter-spacing: var(--ui-letter-normal);
+  }
+
+  .ui-text-caption {
+    font-size: var(--ui-text-caption);
+    line-height: var(--ui-line-normal);
+    letter-spacing: var(--ui-letter-normal);
+  }
+
+  .ui-text-label {
+    font-size: var(--ui-text-label);
+    line-height: var(--ui-line-tight);
+    letter-spacing: var(--ui-letter-label);
+  }
+
+  .ui-text-body {
+    font-size: var(--ui-text-body);
+    line-height: var(--ui-line-normal);
+    letter-spacing: var(--ui-letter-normal);
+  }
+
+  .ui-control {
+    min-height: var(--ui-control-height-md);
+    border-radius: var(--ui-radius-md);
+    font-size: var(--ui-text-label);
+    line-height: var(--ui-line-tight);
+    letter-spacing: var(--ui-letter-normal);
+  }
+
+  .ui-control-sm {
+    min-height: var(--ui-control-height-sm);
+    border-radius: var(--ui-radius-sm);
+    font-size: var(--ui-text-caption);
+  }
+
+  .ui-control-lg {
+    min-height: var(--ui-control-height-lg);
+    border-radius: var(--ui-radius-lg);
+    font-size: var(--ui-text-body);
+  }
+
+  .ui-card {
+    border-radius: var(--ui-radius-xl);
+    border: var(--border-thick) solid rgba(var(--color-border), var(--ui-surface-border-alpha));
+  }
+
+  .ui-focus-ring {
+    outline: none;
+  }
+
+  .ui-focus-ring:focus-visible {
+    box-shadow: var(--ui-focus-ring);
+  }
+}

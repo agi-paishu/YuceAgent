@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "exceptions": [],
+  "modules": [
+    {
+      "id": "local-session",
+      "root": "src-tauri/src/auth",
+      "doc": "docs/modules/local-session.md",
+      "entries": ["src-tauri/src/auth/mod.rs"],
+      "dependsOn": [],
+      "evidence": [{"path":"src-tauri/src/auth/mod.rs","sha256":"34ebd69c5bf01ff7e24ddc79af270b4e66394d0f478b17252fe9e1bffbca9734"}]
+    },
+    {
+      "id": "model-settings",
+      "root": "src/components/settings",
+      "doc": "docs/modules/model-gateway.md",
+      "entries": ["src/components/settings/SettingsModal.tsx"],
+      "dependsOn": [],
+      "evidence": [{"path":"src/components/settings/SettingsModal.tsx","sha256":"90e991c8464a713cedaf05e613dc9fe453c482f1bb72d55dbd4723902d5697f6"}]
+    },
+    {
+      "id": "media-relay",
+      "root": "src-tauri/src/video_generation",
+      "doc": "docs/modules/media-services.md",
+      "entries": ["src-tauri/src/video_generation/media_relay.rs"],
+      "dependsOn": [],
+      "evidence": [{"path":"src-tauri/src/video_generation/media_relay.rs","sha256":"7b0ac00db3d4459b0781f7bee2e0b6973cfa4f11e6e3a1ca75f84fad07bcd773"}]
+    },
+    {
+      "id": "ark-cloud-assets",
+      "root": "src-tauri/src/ark_seedance",
+      "doc": "docs/modules/media-services.md",
+      "entries": ["src-tauri/src/ark_seedance/cloud_assets.rs"],
+      "dependsOn": [],
+      "evidence": [{"path":"src-tauri/src/ark_seedance/cloud_assets.rs","sha256":"2852ebbe6b427aee378fff121cd3711a773f731f073bb023efcbb1a2ca87a688"}]
+    }
+  ],
+  "shared": [
+    { "path": "src/App.tsx", "reason": "客户端应用入口及本地会话路由" },
+    { "path": "src/components/auth/AuthExitNotice.tsx", "reason": "共享客户端入口保留的本地版会话提示适配点" },
+    { "path": "src/config/runtime.ts", "reason": "多个客户端功能共享的连接默认值" },
+    { "path": "src/utils/chaojizhiti-endpoint.ts", "reason": "多个客户端功能共享的用户网关地址解析" },
+    { "path": "src/utils/model-routing.ts", "reason": "配置界面和生成调用共享的模型 ID 规则" },
+    { "path": "src-tauri/build.rs", "reason": "整个客户端共用的 Tauri 桌面构建入口" },
+    { "path": "src-tauri/src/lib.rs", "reason": "桌面 IPC 和应用状态注册入口" },
+    { "path": "src-tauri/src/video_generation.rs", "reason": "视频任务与素材中转的现有 IPC 边界" },
+    { "path": "src-tauri/src/ark_seedance.rs", "reason": "方舟视频与云素材共享的 IPC 类型和凭据" },
+    { "path": "src-tauri/src/agent_runtime/credential_store.rs", "reason": "智体工作区共享的系统凭据入口" },
+    { "path": "scripts/check-client-config.mjs", "reason": "桌面连接默认值与网关行为的跨模块测试" }
+  ]
+}

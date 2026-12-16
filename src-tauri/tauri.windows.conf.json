@@ -1,0 +1,14 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "bundle": {
+    "externalBin": [
+      "binaries/chaojizhiti",
+      "binaries/ffmpeg",
+      "binaries/ffprobe"
+    ],
+    "resources": [
+      "third-party/ffmpeg/LICENSE",
+      "third-party/ffmpeg/README.txt"
+    ]
+  }
+}

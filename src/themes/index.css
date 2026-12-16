@@ -1,0 +1,429 @@
+/*
+  Theme System — 4 Active Themes
+  Variables govern shape, form, and texture just as much as color.
+*/
+
+/* Base UI tokens for gradual readability upgrades.
+   These are opt-in and do not alter existing component classes directly. */
+:root {
+  --ui-font-family: "Microsoft YaHei UI", "Segoe UI", "PingFang SC", "Hiragino Sans GB", system-ui, sans-serif;
+
+  --ui-text-micro: 11px;
+  --ui-text-caption: 12px;
+  --ui-text-label: 13px;
+  --ui-text-body: 14px;
+  --ui-text-body-lg: 15px;
+  --ui-text-title-sm: 16px;
+  --ui-text-title-md: 18px;
+  --ui-text-title-lg: 22px;
+
+  --ui-line-tight: 1.25;
+  --ui-line-normal: 1.45;
+  --ui-line-relaxed: 1.65;
+  --ui-letter-normal: 0;
+  --ui-letter-label: 0.02em;
+
+  --ui-space-1: 4px;
+  --ui-space-2: 8px;
+  --ui-space-3: 12px;
+  --ui-space-4: 16px;
+  --ui-space-5: 20px;
+  --ui-space-6: 24px;
+
+  --ui-control-height-sm: 32px;
+  --ui-control-height-md: 38px;
+  --ui-control-height-lg: 44px;
+  --ui-hit-target-min: 36px;
+
+  --ui-radius-xs: 8px;
+  --ui-radius-sm: 10px;
+  --ui-radius-md: 12px;
+  --ui-radius-lg: 16px;
+  --ui-radius-xl: 20px;
+  --ui-radius-pill: 999px;
+
+  --ui-surface-border-alpha: 0.18;
+  --ui-surface-hover-alpha: 0.08;
+  --ui-focus-ring: 0 0 0 3px rgba(var(--color-primary), 0.22);
+}
+
+[data-ui-density="comfortable"] {
+  --ui-text-micro: 12px;
+  --ui-text-caption: 13px;
+  --ui-text-label: 14px;
+  --ui-text-body: 15px;
+  --ui-text-body-lg: 16px;
+  --ui-text-title-sm: 17px;
+  --ui-text-title-md: 20px;
+  --ui-text-title-lg: 24px;
+
+  --ui-control-height-sm: 36px;
+  --ui-control-height-md: 42px;
+  --ui-control-height-lg: 48px;
+  --ui-hit-target-min: 40px;
+
+  --ui-radius-sm: 12px;
+  --ui-radius-md: 14px;
+  --ui-radius-lg: 18px;
+  --ui-radius-xl: 22px;
+}
+
+[data-ui-density="spacious"] {
+  --ui-text-micro: 13px;
+  --ui-text-caption: 14px;
+  --ui-text-label: 15px;
+  --ui-text-body: 16px;
+  --ui-text-body-lg: 17px;
+  --ui-text-title-sm: 18px;
+  --ui-text-title-md: 22px;
+  --ui-text-title-lg: 26px;
+
+  --ui-control-height-sm: 40px;
+  --ui-control-height-md: 46px;
+  --ui-control-height-lg: 52px;
+  --ui-hit-target-min: 44px;
+
+  --ui-radius-sm: 14px;
+  --ui-radius-md: 16px;
+  --ui-radius-lg: 20px;
+  --ui-radius-xl: 24px;
+}
+
+/* ═══ Theme 1: Cyberpunk (Default Dark) ═══ */
+:root, [data-theme="cyberpunk"] {
+  --color-bg-base: 3 0 20;
+  --color-bg-panel: 10 10 20;
+  --color-bg-input: 5 5 10;
+  --color-text-main: 224 231 255;
+  --color-text-muted: 255 255 255;
+  --color-primary: 236 72 153;
+  --color-secondary: 6 182 212;
+  --color-tertiary: 168 85 247;
+  --color-border: 255 255 255;
+
+  --radius-panel: 16px;
+  --radius-btn: 8px;
+  --border-thick: 1px;
+  --panel-blur: blur(24px);
+  --shadow-btn: 0 0 15px rgba(236, 72, 153, 0.4);
+  --shadow-panel: inset 0 0 50px rgba(255, 255, 255, 0.1);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.2;
+}
+
+/* ═══ Theme 2: Apple Glass (Light) ═══ */
+[data-theme="apple-glass"] {
+  --color-bg-base: 240 242 245;
+  --color-bg-panel: 255 255 255;
+  --color-bg-input: 245 246 250;
+  --color-text-main: 28 28 30;
+  --color-text-muted: 60 60 67;
+  --color-primary: 0 122 255;
+  --color-secondary: 88 86 214;
+  --color-tertiary: 255 45 85;
+  --color-border: 0 0 0;
+
+  --radius-panel: 20px;
+  --radius-btn: 12px;
+  --border-thick: 0px;
+  --panel-blur: blur(40px);
+  --shadow-btn: 0 2px 8px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06), inset 0 1px 0 rgba(255,255,255,0.9);
+  --font-base: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  --bg-grid-opacity: 0.02;
+}
+
+/* ═══ Theme 3: Neo Brutalism (Yellow) ═══ */
+[data-theme="neo-brutalism"] {
+  --color-bg-base: 255 204 0;
+  --color-bg-panel: 255 255 255;
+  --color-bg-input: 255 255 255;
+  --color-text-main: 0 0 0;
+  --color-text-muted: 0 0 0;
+  --color-primary: 255 51 102;
+  --color-secondary: 51 51 255;
+  --color-tertiary: 0 0 0;
+  --color-border: 0 0 0;
+
+  --radius-panel: 0px;
+  --radius-btn: 0px;
+  --border-thick: 3px;
+  --panel-blur: blur(0px);
+  --shadow-btn: 6px 6px 0px #000;
+  --shadow-panel: 12px 12px 0px #000;
+  --font-base: 'Impact', 'Arial Black', sans-serif;
+  --bg-grid-opacity: 0;
+}
+
+/* ═══ Theme 4: Retro Terminal (Dark) ═══ */
+[data-theme="retro-terminal"] {
+  --color-bg-base: 8 8 12;
+  --color-bg-panel: 16 16 22;
+  --color-bg-input: 12 12 18;
+  --color-text-main: 220 225 235;
+  --color-text-muted: 140 145 160;
+  --color-primary: 130 180 255;
+  --color-secondary: 100 220 180;
+  --color-tertiary: 200 140 255;
+  --color-border: 255 255 255;
+
+  --radius-panel: 12px;
+  --radius-btn: 8px;
+  --border-thick: 1px;
+  --panel-blur: blur(12px);
+  --shadow-btn: 0 4px 12px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255,255,255,0.06);
+  --shadow-panel: 0 12px 40px rgba(0, 0, 0, 0.7), 0 4px 12px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.04);
+  --font-base: "Inter", "Helvetica Neue", Helvetica, sans-serif;
+  --bg-grid-opacity: 0.04;
+}
+
+/* ═══ Global Utilities ═══ */
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(800px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+.custom-scrollbar::-webkit-scrollbar { width: 4px; height: 6px; }
+.custom-scrollbar::-webkit-scrollbar-track { background: rgba(var(--color-border), 0.05); }
+.custom-scrollbar::-webkit-scrollbar-thumb { background: rgba(var(--color-border), 0.2); border-radius: var(--radius-btn); }
+.custom-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-primary), 0.5); }
+
+.workflow-result-scrollbar { scrollbar-width: thin; scrollbar-color: rgba(var(--color-tertiary), 0.76) rgba(var(--color-bg-panel), 0.82); }
+.workflow-result-scrollbar::-webkit-scrollbar { width: 10px; height: 10px; }
+.workflow-result-scrollbar::-webkit-scrollbar-track {
+  border-radius: var(--radius-btn);
+  background: rgba(var(--color-bg-panel), 0.82);
+  box-shadow: inset 0 0 0 1px rgba(var(--color-border), 0.12);
+}
+.workflow-result-scrollbar::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: var(--radius-btn);
+  background: rgba(var(--color-tertiary), 0.76);
+  background-clip: content-box;
+}
+.workflow-result-scrollbar::-webkit-scrollbar-thumb:hover { background: rgba(var(--color-primary), 0.86); background-clip: content-box; }
+
+/* ═══ Theme 5: Polar Aurora (星际极光 - 冷青绿) ═══ */
+[data-theme="polar-aurora"] {
+  --color-bg-base: 6 16 16;         /* 冰川深青 */
+  --color-bg-panel: 14 26 26;       /* 极光暗绿面板 */
+  --color-bg-input: 9 20 20;
+  --color-text-main: 220 245 240;   /* 极光白 */
+  --color-text-muted: 130 165 160;
+  --color-primary: 52 211 153;      /* 极光薄荷绿 */
+  --color-secondary: 34 211 238;     /* 电离冰蓝 */
+  --color-tertiary: 45 212 191;
+  --color-border: 52 211 153;
+
+  --radius-panel: 14px;
+  --radius-btn: 8px;
+  --border-thick: 1px;
+  --panel-blur: blur(25px);
+  --shadow-btn: 0 0 15px rgba(52, 211, 153, 0.3);
+  --shadow-panel: 0 8px 32px rgba(4, 12, 12, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.12;
+}
+
+/* ═══ Theme 6: Event Horizon (视界红移 - 暖红橙) ═══ */
+[data-theme="event-horizon"] {
+  --color-bg-base: 12 6 6;          /* 深炭红黑 */
+  --color-bg-panel: 22 14 14;       /* 熔岩暗红面板 */
+  --color-bg-input: 16 10 10;
+  --color-text-main: 254 242 242;   /* 耀变白 */
+  --color-text-muted: 185 150 150;
+  --color-primary: 249 115 22;      /* 闪焰高能橙 */
+  --color-secondary: 239 68 68;     /* 视界重红 */
+  --color-tertiary: 245 158 11;
+  --color-border: 249 115 22;
+
+  --radius-panel: 12px;
+  --radius-btn: 6px;
+  --border-thick: 1px;
+  --panel-blur: blur(20px);
+  --shadow-btn: 0 0 15px rgba(249, 115, 22, 0.35);
+  --shadow-panel: 0 8px 32px rgba(10, 4, 4, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.03);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.1;
+}
+
+/* ═══ Theme 7: Deep Abyss (深海深渊 - 幽光绿) ═══ */
+[data-theme="deep-abyss"] {
+  --color-bg-base: 3 6 15;          /* 深渊绝对墨蓝 */
+  --color-bg-panel: 10 15 32;       /* 潜艇舱深海蓝面板 */
+  --color-bg-input: 6 10 24;
+  --color-text-main: 224 242 254;   /* 荧光白 */
+  --color-text-muted: 125 155 180;
+  --color-primary: 5 206 145;       /* 发光水母绿 */
+  --color-secondary: 56 189 248;    /* 深渊电光蓝 */
+  --color-tertiary: 99 102 241;
+  --color-border: 5 206 145;
+
+  --radius-panel: 16px;
+  --radius-btn: 8px;
+  --border-thick: 1px;
+  --panel-blur: blur(35px);
+  --shadow-btn: 0 0 18px rgba(5, 206, 145, 0.4);
+  --shadow-panel: 0 10px 40px rgba(1, 4, 12, 0.7), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.15;
+}
+
+/* ═══ Theme 8: Cyber Pulse (赛博脉冲 - 粉青撞色) ═══ */
+[data-theme="cyber-pulse"] {
+  --color-bg-base: 11 5 18;         /* 深电极紫 */
+  --color-bg-panel: 22 12 36;       /* 霓虹暗紫面板 */
+  --color-bg-input: 16 8 26;
+  --color-text-main: 253 244 255;
+  --color-text-muted: 180 150 190;
+  --color-primary: 244 63 94;       /* 激光珊瑚粉 */
+  --color-secondary: 6 182 212;     /* 电能青蓝 */
+  --color-tertiary: 168 85 247;
+  --color-border: 244 63 94;
+
+  --radius-panel: 14px;
+  --radius-btn: 8px;
+  --border-thick: 1.5px;
+  --panel-blur: blur(20px);
+  --shadow-btn: 0 0 15px rgba(244, 63, 94, 0.4);
+  --shadow-panel: 0 8px 30px rgba(5, 1, 10, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.18;
+}
+
+/* ═══ Theme 9: Mech Dawn (废土黎明 - 重工黄) ═══ */
+[data-theme="mech-dawn"] {
+  --color-bg-base: 18 19 22;        /* 重工钛合金暗灰 */
+  --color-bg-panel: 28 30 35;       /* 钢板装甲灰面板 */
+  --color-bg-input: 22 23 27;
+  --color-text-main: 243 244 246;
+  --color-text-muted: 156 163 175;
+  --color-primary: 234 179 8;       /* 警戒信号黄 */
+  --color-secondary: 249 115 22;     /* 警示橙 */
+  --color-tertiary: 107 114 128;
+  --color-border: 234 179 8;
+
+  --radius-panel: 8px;
+  --radius-btn: 4px;
+  --border-thick: 2px;
+  --panel-blur: blur(5px);
+  --shadow-btn: 4px 4px 0px #000000;
+  --shadow-panel: 8px 8px 0px rgba(0, 0, 0, 0.8), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --font-base: "Impact", "Arial Black", monospace;
+  --bg-grid-opacity: 0.22;
+}
+
+/* ═══ Theme 10: Biosphere (钛白生态 - 亮绿) ═══ */
+[data-theme="biosphere"] {
+  --color-bg-base: 242 246 242;    /* 钛白生态舱背景 */
+  --color-bg-panel: 255 255 255;   /* 生态舱超净陶瓷白 */
+  --color-bg-input: 230 238 232;
+  --color-text-main: 15 23 18;     /* 曜石墨绿文字 */
+  --color-text-muted: 90 110 95;
+  --color-primary: 16 185 129;     /* 嫩芽叶绿素 */
+  --color-secondary: 14 165 233;    /* 晴空蓝 */
+  --color-tertiary: 234 179 8;
+  --color-border: 0 0 0;
+
+  --radius-panel: 16px;
+  --radius-btn: 8px;
+  --border-thick: 0px;
+  --panel-blur: blur(40px);
+  --shadow-btn: 0 4px 12px rgba(16, 185, 129, 0.2);
+  --shadow-panel: 0 8px 32px rgba(15, 23, 18, 0.04), inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.04;
+}
+
+/* ═══ Theme 11: Quantum Void (暗物质偏振 - 紫外✖酸橙绿) ═══ */
+[data-theme="quantum-void"] {
+  --color-bg-base: 3 4 8;           /* 极端空无曜石黑 */
+  --color-bg-panel: 11 12 20;       /* 暗物质钛钢面板 */
+  --color-bg-input: 6 7 13;
+  --color-text-main: 243 244 246;
+  --color-text-muted: 139 92 246;   /* 偏振紫外光色作为辅助字 */
+  --color-primary: 163 230 53;      /* 放射性酸橙绿 */
+  --color-secondary: 139 92 246;    /* 365nm 偏振紫外光 */
+  --color-tertiary: 6 182 212;
+  --color-border: 139 92 246;       /* 紫外荧光边界 */
+
+  --radius-panel: 18px;             /* 极度平滑的圆角 */
+  --radius-btn: 8px;
+  --border-thick: 1px;
+  --panel-blur: blur(35px);
+  --shadow-btn: 0 0 16px rgba(163, 230, 53, 0.4);
+  --shadow-panel: 0 12px 40px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(139, 92, 246, 0.15);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.18;          /* 略明显的偏振量子网格 */
+}
+
+/* ═══ Theme 12: Molten Core (超导熔融 - 洋红✖极光金) ═══ */
+[data-theme="molten-core"] {
+  --color-bg-base: 10 7 10;         /* 反应堆高热冷却黑 */
+  --color-bg-panel: 22 13 22;       /* 高热过载炭黑 */
+  --color-bg-input: 15 9 15;
+  --color-text-main: 253 244 245;
+  --color-text-muted: 244 63 94;    /* 能量辐射红辅助字 */
+  --color-primary: 236 72 153;      /* 等离子洋红色 */
+  --color-secondary: 234 179 8;      /* 超导跃迁极光金 */
+  --color-tertiary: 244 63 94;
+  --color-border: 236 72 153;
+
+  --radius-panel: 14px;
+  --radius-btn: 6px;
+  --border-thick: 1px;
+  --panel-blur: blur(25px);
+  --shadow-btn: 0 0 15px rgba(236, 72, 153, 0.4), 0 0 4px rgba(234, 179, 8, 0.2);
+  --shadow-panel: 0 10px 35px rgba(8, 2, 8, 0.6), inset 0 1px 0 rgba(236, 72, 153, 0.1);
+  --font-base: ui-sans-serif, system-ui, sans-serif;
+  --bg-grid-opacity: 0.08;
+}
+
+/* ═══ Theme 13: Android White (仿生前哨 - 亮白✖钴蓝✖红) ═══ */
+[data-theme="android-white"] {
+  --color-bg-base: 245 247 250;     /* 仿生人冰冷液态硅胶白 */
+  --color-bg-panel: 255 255 255;    /* 无尘净化舱陶瓷白 */
+  --color-bg-input: 235 239 245;
+  --color-text-main: 15 23 42;      /* 纯曜石深灰文字 */
+  --color-text-muted: 37 99 235;     /* 科技钴蓝作为辅助字 */
+  --color-primary: 37 99 235;       /* 科技钴蓝 */
+  --color-secondary: 220 38 38;     /* 警戒重力深红 */
+  --color-tertiary: 79 70 229;
+  --color-border: 37 99 235;
+
+  --radius-panel: 20px;             /* 极度冷酷的平滑大圆角 */
+  --radius-btn: 10px;
+  --border-thick: 1.5px;            /* 清晰的光栅边界 */
+  --panel-blur: blur(45px);
+  --shadow-btn: 0 4px 12px rgba(37, 99, 235, 0.25);
+  --shadow-panel: 0 12px 40px rgba(15, 23, 42, 0.06), 0 2px 8px rgba(15, 23, 42, 0.03), inset 0 1px 0 rgba(255, 255, 255, 0.95);
+  --font-base: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bg-grid-opacity: 0.03;          /* 几不可见的微米网格 */
+}
+
+/* ═══ Theme 14: Electrolyte Pulse (放射电解质 - 酸性黄✖天青) ═══ */
+[data-theme="electrolyte-pulse"] {
+  --color-bg-base: 2 4 15;          /* 极深电磁深蓝 */
+  --color-bg-panel: 8 10 30;        /* 液体电解池暗蓝 */
+  --color-bg-input: 4 6 20;
+  --color-text-main: 240 253 250;
+  --color-text-muted: 0 240 255;    /* 天青色作为辅助字 */
+  --color-primary: 204 255 0;       /* 放射性酸性黄 (极其刺眼) */
+  --color-secondary: 0 240 255;     /* 等离子天青蓝 */
+  --color-tertiary: 204 255 0;
+  --color-border: 204 255 0;
+
+  --radius-panel: 0px;              /* 绝对直角！叛逆美学 */
+  --radius-btn: 0px;
+  --border-thick: 1px;
+  --panel-blur: blur(10px);
+  --shadow-btn: 0 0 15px rgba(204, 255, 0, 0.5); /* 极强的液体荧光光晕 */
+  --shadow-panel: 0 8px 30px rgba(0, 0, 0, 0.7), 0 0 10px rgba(0, 240, 255, 0.15); /* 双重荧光影 */
+  --font-base: monospace;           /* 复古极客等宽字 */
+  --bg-grid-opacity: 0.25;          /* 高饱和度网格线 */
+}

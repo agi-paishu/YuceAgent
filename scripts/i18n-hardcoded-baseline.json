@@ -1,0 +1,2111 @@
+{
+  "description": "Baseline of existing hardcoded Chinese UI text. Run npm run i18n:check to block new hardcoded UI text.",
+  "updatedAt": "2026-05-26T19:52:31.385Z",
+  "entries": [
+    {
+      "file": "src/App.tsx",
+      "text": "[分区 ${...}] 文字模型没有返回有效提示词，已中断生成。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "[款式 ${...} / 分区 ${...}] 文字模型没有返回有效提示词，已中断生成。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "[队列 ${...}] 图片模型未返回有效图片内容。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "产品图${...}",
+      "count": 2
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "任务已创建",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "保存失败：${...}",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "内联生成仅支持 GPT 图片模型。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "内联生成仅支持同一提示词的一组图片，当前任务包含多条不同提示词。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "参考图${...}",
+      "count": 2
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "固定生成 ${...} 时，必须填写${...}。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "图片上传处理失败",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "图片生成部分失败：失败 ${...} 张。首个错误：${...}",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "图片读取失败",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "存在空的图片提示词，已中断生成。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "当前功能仅支持桌面端本地生成图",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "当前预览图无法打开精修",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "当前预览图没有本地文件路径，无法加入上传区",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "批量处理模式下产品图来自款式文件夹，不能从预览图直接加入产品图",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "批量文件夹读取仅支持桌面端。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "批量模式需要选择包含图片的产品图文件夹，子文件夹会作为款式任务。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "批量详情页分区图包含多条分区提示词，不能使用内联生成。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "无效的图片 data URL，无法暂存索引图。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "模型配置缺少 API Key，请先在模型配置中填写 API Key。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "模型配置缺少图片模型，请先在模型配置中选择图片模型。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "模型配置缺少站点名，请先在模型配置中填写站点名。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "生成图导入失败",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "详情页分区图必须上传至少 1 张产品图，不能只靠参考图或纯文字生成。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "详情页分区图必须先使用文字模型生成分区提示词，请先配置可用的文字模型和 API Key。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "详情页分区图批量模式必须选择包含图片的产品图父文件夹。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "详情页分区图至少需要选择 1 个分区类型后才能生成。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "请先在模型配置中填写 API 端点、API Key 和图片模型",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "请先配置 API Key",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "请选择固定生成模板。",
+      "count": 1
+    },
+    {
+      "file": "src/App.tsx",
+      "text": "选择的父文件夹下没有检测到包含图片的款式子文件夹。",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "AI 正在回复...",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "AI对话",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "AI对话设置",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "上传",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "保存",
+      "count": 2
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "保留对话轮次",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "兼容策略：默认只发送通用参数；penalty、seed、thinking 等参数仅在非默认或启用时发送。不支持的模型可能自动忽略，或由中转返回错误。思考模式不会显示隐藏推理链，只显示模型正常返回的可见内容。",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "内置提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "最大输出 tokens",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "删除对话",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "发送",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "取消",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "启用思考模式",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "当前文字模型：",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "思考预算 tokens",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "恢复默认",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "新对话",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "新建对话",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "热度 temperature",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "留空表示不发送",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "粘贴",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "自定义",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "设置",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "设置会保存到本机，下次启动继续生效。",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "超时 timeout(ms)",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "输入对话内容，Ctrl+V 可粘贴截图，Enter 发送，Shift+Enter 换行",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "采样范围 top_p",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "重命名",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "重命名对话",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "重试次数",
+      "count": 1
+    },
+    {
+      "file": "src/components/chat/ChatPanel.tsx",
+      "text": "默认流式输出",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "复制",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "导出",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "当前显示",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "搜索 requestId / 错误码 / 文件名",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "日志文件",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "暂无详细日志",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "条，最多保留最近 3000 条。",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "清空",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "记录 API 调用、图片/视频任务、上传、保存与后端事件",
+      "count": 1
+    },
+    {
+      "file": "src/components/logs/RuntimeLogModal.tsx",
+      "text": "详细运行日志",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "🎯 海报文案",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "📄 详情页模板",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "个区块，将按顺序依次生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "主标题：例如 618 狂欢大促",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "共",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "副标题：例如 全场低至 3 折",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "文案将作为海报生成的 Prompt 一部分",
+      "count": 1
+    },
+    {
+      "file": "src/components/options/TypeOptionsPanel.tsx",
+      "text": "行动号召：例如 立即抢购",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "Excel 文件",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "上一页",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "下一页",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "余额 / 用量详细日志",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "充值",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "全部类型",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "全部结果",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "关闭",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "加载失败：",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "失败",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "完成",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "导出 Excel",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "当前 key：仅查询当前配置的 API Key 日志，可按时间、模型、类型和成功状态筛选",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "总费用:",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "成功",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "日志接口 ${...}: ${...}",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "时间",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "查询时间",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "模型名",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "正在加载当前 key 的日志…",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "每页",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "没有符合条件的日志",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "消费",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "清空时间",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "端点或 API Key 为空",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "第",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "管理",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "类型",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "系统",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "自定义时间",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "记录:",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "费用",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "输入",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "输入:",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "输出",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "输出:",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "错误",
+      "count": 1
+    },
+    {
+      "file": "src/components/params/TokenUsageDetailModal.tsx",
+      "text": "页",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "关闭",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "可选，最多 5 张",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "图片精修",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "导入辅助参考图",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "撤回",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "替换当前图",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "橡皮擦",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "点击缩略图直接载入画布，替换当前图时使用当前选中图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "生成时会把当前画布作为主参考图；涂抹区域表示需要重点修改，未涂抹区域要求保持不变。",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "生成结果",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "画笔",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "画笔大小",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "红色",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "蓝色",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "输入精修要求，例如：将黄色涂抹区域改成红色丝绸质感，其他区域保持不变...",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "颜色",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/ImageMarkupModal.tsx",
+      "text": "黄色",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "上传图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "加入精修",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "图片读取失败",
+      "count": 2
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "快捷指定图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "拖动图片到这里，或 Ctrl+V 粘贴截图",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "文件上传",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "无效的图片 data URL，无法转换为文件。",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "暂无生成历史",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "条",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "清空",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "生成历史",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "精修图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "结果文件保存到当前选择的保存路径，历史最多保留",
+      "count": 1
+    },
+    {
+      "file": "src/components/retouch/RetouchPanel.tsx",
+      "text": "预览加载中",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "下次执行",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "仅批量处理模式生效，启动后按当前配置倒计时执行一次。",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "保存定时",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "取消",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "启用定时任务",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "多久后执行（分钟）",
+      "count": 1
+    },
+    {
+      "file": "src/components/schedule/ScheduleModal.tsx",
+      "text": "定时任务",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "API Key（统一）",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "API 连接",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "Web 演示预设",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "个",
+      "count": 2
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "从当前 API 端点拉取模型列表，多选后保存回填到输入框。",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "保存",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "保存已选模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "取消",
+      "count": 2
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "可选模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "图片模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "已选",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "当前 Web 构建已预置默认端点、模型和 Key。内部测试可直接使用；如果要更换配置，仍可在这里修改，修改结果会保存在当前浏览器本地。",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "搜索模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "文字模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "模型接口",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "模型配置",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "正在获取模型列表...",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "没有可选模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "视频模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "站点名",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "获取模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "输入模型名筛选...",
+      "count": 1
+    },
+    {
+      "file": "src/components/settings/SettingsModal.tsx",
+      "text": "选择",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：不是用户手填参数，而是由文字模型根据产品图自动补全的材质细节。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：不是用户手填参数，而是由文字模型根据分区用途自动补全的场景细节。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：对应“产品名称”参数，用于明确当前商品是什么。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：对应“核心卖点 / 产品参数”，用于告诉模型本分区重点突出什么。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：对应主界面的分辨率。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：对应主界面的画幅比例。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：对应右侧全局“分辨率”，控制细节级别。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "：对应右侧全局“画幅比例”，控制构图方向。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "· 数量:",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "“详情页风格”不会以占位符形式写进这里，但会作为整套分区图的统一风格约束参与生成。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "↩ 恢复默认",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "↩ 重置",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "↩ 重置技能",
+      "count": 3
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "＋ 新增",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "✅ 安装此技能",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "🎨 风格提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "💾 保存修改",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "💾 保存分区提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "💾 保存可视化编辑",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "💾 保存风格提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "📝 直接编辑",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "🗑 删除风格",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "🧩 分区提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "🧱 可视化编辑",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "AI 正在生成技能配置...",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "个 · 比例:",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "产品图组和参考图组不是文本变量，但会和海报图提示词一起发送给模型。它们的具体用途不在这里写死，而是由你编辑的系统提示词和用户实际需求共同决定。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "全局变量",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "分区主模板",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "分区列表",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "分区增强提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "变量:",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "变量说明",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "可选值：",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "图片输入分组",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "增强提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "已覆盖",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "建议写清楚：色彩倾向、背景体系、布光方式、质感方向、构图气质，以及需要避免的跑偏风格。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "当前只保证系统会正确区分两组图片，并要求最终结果不要带出底部蓝色打标栏。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "提示词配置",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "暂无可编辑风格",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "海报图变量说明",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "海报图和详情页分区图不同，这里没有分区模板，但现在已经支持明确的模板变量写法。主界面填写的海报参数会在运行时映射成下列变量，并参与文字模型生成。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "直接编辑技能的 JSON 配置。修改后点击\"保存\"即生效。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "管理详情页风格提示词。这里定义的是每个风格背后真正发给模型的统一风格约束，不只是风格名称。保存后，“详情页分区图”里的风格下拉项会同步更新。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "系统提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "编辑 16 个分区的专属 Golden Template 与 Enhance。共享参数保持不变，修改会保存到当前技能覆盖配置中。这里可以直接使用中文，生成时会按你填写的内容参与该分区提示词。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "负向提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "这里建议只修改真正属于技能规则的部分：系统提示词决定整体生成策略，增强提示词负责补强风格或质感，负向提示词负责限制错误倾向。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "重新生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "面向图片类技能的可视化编辑。这里仅编辑技能自身的提示词规则；产品名称、角度、海报文案、场景选择、默认比例、默认张数等仍然以主界面参数为准，不在这里修改。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "风格列表",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "风格名称",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "风格名称会自动同步到“详情页风格”下拉选项中",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "风格提示词不是一句简单标签，而是一段真正参与生成的统一风格约束。",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "风格提示词内容",
+      "count": 1
+    },
+    {
+      "file": "src/components/skills/SkillEditorModal.tsx",
+      "text": "风格提示词说明",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/json-tolerant.ts",
+      "text": "模型返回 JSON 无法解析：${...}",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "${...} 个片段",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "Excel 文件",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "上传本地视频",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "上传视频并点击开始视频拆解后，这里会显示整条视频的钩子、节奏、卖点和转化总结。",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "不抽帧",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "个片段分析项",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "作用：",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "全选",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "分析内容选择",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "单次生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "单次生成会按一个视频创建一个后端任务；批量生成后续会按文件夹/多视频创建队列任务。",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "卖点逻辑",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "原视频导入",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "发送到：脚本生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "后端任务模式",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "填写片段分析内容",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "复刻建议",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "导出Excel文件",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "已下载到本地临时目录：",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "开头钩子",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "当前拆解模式",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "批量生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "批量生成后续接入后端视频任务队列",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "抽帧设置",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "抽帧间隔",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "拆解 JSON 中没有可用片段",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "拆解 JSON 中缺少 timeline",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "拆解总结",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "拆解总结待解析",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "拆解片段待解析",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "整条视频级信息，发送脚本生成时会作为全局复刻依据",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "智能拆解",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "智能模式可由模型自动决定片段边界",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "每 1 秒",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "每 3 秒",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "清空",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "点击选择或拖入 MP4 / MOV / WEBM，直接交给多模态模型拆解",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "片段",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "片段作用",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "片段拆解结果",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "状态",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "视频拆解原始 JSON",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "视频概括",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "视频理解模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "视频链接",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "移除",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "粘贴抖音链接，点击下载按钮",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "自定义",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "节奏结构",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "解析完成后会按片段显示时间段、画面内容、口播字幕和画面文字拆解。",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "请选择需要拆解的分析内容。",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "转化路径",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "输入自定义秒数，例如 2",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "返回片段数",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "钩子评分",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "项",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoAnalyzePanel.tsx",
+      "text": "默认折叠，展开后选择本次需要拆解的维度",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "上传图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "上传视频",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "关闭",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "分镜图 ${...}",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "分镜图生成历史",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "分镜缩略图",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "删除后本次生成不使用该素材",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "参考素材放大预览",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "当前任务状态：",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "暂无分镜图历史",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "暂无参考素材",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "暂无视频生成历史",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "点击放大预览",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "生成视频",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "生成视频使用的图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "生成视频历史",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "视频提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "视频时长",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "视频模型",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "视频比例",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "秒",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "请先生成分镜图，或上传图片/视频",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoGeneratePanel.tsx",
+      "text": "输入视频生成提示词，例如：严格参考分镜图，保持产品一致，按镜头时间生成完整竖版短视频...",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "· 镜头 #",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "Gemini 视频理解拆解结构，替换新产品后生成脚本、分镜图和视频",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "上传产品图",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "上传后显示对应缩略图，不预留空位置",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "个分析项 ·",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "个片段 ·",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "主体、留白、层次",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "产品动作",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "产品可见度",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "产品名称",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "产品图 ${...}",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "产品图引用",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "产品重点",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "例如：清晨厨房、都市夜景、高端浴室、极简摄影棚",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "促单和行动号召",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "保存路径：",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "关闭",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "内容公式",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜图与视频模型生成队列",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表最终提示词预览",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表图放大预览",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表图片已生成，但预览地址暂不可用",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表图片生成失败：没有返回图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表提示词结果缺少 storyboard_sheet_prompt",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表生成提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜表画面提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "分镜角色",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "前三秒抓人方式",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "剪辑速度和停顿",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "卖点推进顺序",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "卖点逻辑",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "原片段参考",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "参考产品图背景",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "发送到视频生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "口播/字幕",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "图片${...}",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "场景背景",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "填写${...}",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "填写额外要求，例如：更偏小红书种草、口播更自然、突出轻奢感、不要强促销",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "声音提示",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "复刻维度",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "大字报、贴纸、价格、卖点文字",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "字幕与逐句文案",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "字幕口播",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "字幕选择",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "容易传播原因",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "导入高价值视频并逐秒解析",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "已接收拆解内容",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "开头吸引力评分",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "开头钩子",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "恢复默认",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "情绪变化与爆点",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "情绪曲线",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "摄影参数",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "新产品信息",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "新视频脚本",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "新视频脚本内容",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "时间",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "景别、转场、运动",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "替换为新产品并生成复刻脚本",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "比例",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "灯光",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "点击放大查看分镜表图",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "爆点因素",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "生成脚本后，再点击“生成分镜表图”，这里会显示分镜图预览。",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "电商短视频分镜表图",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "画面内容",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "画面文字",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "画面文字拆解",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "画面构图",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "确定保存",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "视频复刻引擎",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "视频拆解",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "视频生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "视频生成提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "视频语音",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "等待分镜图生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "等待生成新视频脚本",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "结构公式抽象",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "脚本总览",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "脚本生成",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "脚本生成最终提示词预览",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "脚本生成提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "自定义需求",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "节奏密度",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "节奏规则",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "表演提示",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "设置提示词",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "说话人/语气",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "转化设计",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "转场",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "输入秒数，最多 30",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "连续性",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "选择图片",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "选择镜头数量和脚本时间后，点击左侧“生成复刻脚本”。",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "钩子评分",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "镜头",
+      "count": 2
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "镜头运动",
+      "count": 1
+    },
+    {
+      "file": "src/components/video/VideoWorkspace.tsx",
+      "text": "镜头运镜",
+      "count": 1
+    }
+  ]
+}

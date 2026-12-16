@@ -1,0 +1,57 @@
+# Logs
+/logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+web
+src-tauri/target
+.codex-logs
+*.local
+*.local.json
+configs/private/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+
+# 自动补充的关键规则
+.git
+.venv
+.venv/**
+venv
+venv/**
+__pycache__
+dist_nuitka
+dist_nuitka/**
+build
+Thumbs.db
+.cache
+tmp
+temp
+*.exe
+*.dll
+/src-tauri/binaries/chaojizhiti-*
+
+# Locally built macOS helper executables
+/src-tauri/binaries/*-apple-darwin

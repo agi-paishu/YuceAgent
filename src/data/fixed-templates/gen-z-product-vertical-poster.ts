@@ -1,0 +1,122 @@
+import type { FixedTemplateDefinition } from './types';
+
+const SMART_OPTION = '智能';
+const CUSTOM_OPTION = '自定义';
+
+export const genZProductVerticalPosterTemplate: FixedTemplateDefinition = {
+  id: 'gen-z-product-vertical-poster',
+  mode: 'fixed-gen-z-product-vertical-poster',
+  name: 'Z世代产品竖版海报',
+  icon: '▥',
+  category: '海报',
+  purpose: 'poster',
+  productCategory: 'general',
+  thumbnail: {
+    title: 'GEN Z',
+    subtitle: 'Vertical poster',
+    tone: 'purple',
+    layout: 'poster',
+  },
+  description: 'Z世代商业产品竖版海报，适合品牌活动、社媒传播、电商促销和年轻化产品广告。',
+  supportsSmartExtract: true,
+  fields: [
+    {
+      key: 'productType',
+      label: '产品类型',
+      type: 'text',
+      required: true,
+      placeholder: '例如：饮品 / 护肤品 / 潮流包装 / 数码配件 / 生活方式产品',
+    },
+    {
+      key: 'modelPerson',
+      label: '人物设定',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '无人物', '女模特', '男模特', '青年潮流模特', '生活方式模特', CUSTOM_OPTION],
+    },
+    {
+      key: 'poseStyle',
+      label: '人物姿势',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '坐姿互动', '倚靠产品', '伸展姿态', '活力站姿', '时尚摆拍', CUSTOM_OPTION],
+      visibleWhen: { field: 'modelPerson', notEquals: '无人物' },
+    },
+    {
+      key: 'backgroundStyle',
+      label: '背景风格',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '品牌色块背景', '波浪抽象图案', '年轻潮流纹理', '极简活动海报', '高对比平面设计', CUSTOM_OPTION],
+    },
+    {
+      key: 'primaryColor',
+      label: '品牌主色',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '根据产品主色提取', '亮黄色', '薄荷绿', '电光蓝', '粉紫色', '黑白高对比', CUSTOM_OPTION],
+    },
+    {
+      key: 'secondaryColor',
+      label: '次要对比色',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '产品互补色', '白色', '黑色', '浅灰色', '高饱和撞色', CUSTOM_OPTION],
+    },
+    {
+      key: 'accentColor',
+      label: '强调色',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '活力橙', '荧光绿', '玫红色', '亮蓝色', '少量不强调', CUSTOM_OPTION],
+    },
+    {
+      key: 'headlineText',
+      label: '主标题文案',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '少量英文大标题', '短促销标题', '无文字', CUSTOM_OPTION],
+    },
+    {
+      key: 'supportingText',
+      label: '辅助文案',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '少量英文短句', '极简卖点短句', '无文字', CUSTOM_OPTION],
+    },
+    {
+      key: 'logoText',
+      label: '品牌标志文案',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '使用产品图品牌标识', '无文字', CUSTOM_OPTION],
+    },
+    {
+      key: 'cameraStyle',
+      label: '镜头构图',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '产品最大视觉主体', '产品右侧强主视觉', '产品居中强主视觉', '人物产品重叠构图', '留白排版构图', CUSTOM_OPTION],
+    },
+    {
+      key: 'lightingStyle',
+      label: '光影风格',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, '明亮棚拍光', '干净高光', '柔和真实阴影', '产品轮廓光', '高端海报光影', CUSTOM_OPTION],
+    },
+    {
+      key: 'visualStyle',
+      label: '整体风格',
+      type: 'select',
+      default: SMART_OPTION,
+      options: [SMART_OPTION, 'Z世代商业广告', '高级社媒品牌感', 'Behance海报美学', 'Pinterest流行广告', '电商活动视觉', CUSTOM_OPTION],
+    },
+    {
+      key: 'extraRequirement',
+      label: '补充要求',
+      type: 'textarea',
+      placeholder: '可选，例如：参考图作为构图参考，产品必须最大，不要中文文字，人物不要抢主体',
+    },
+  ],
+};

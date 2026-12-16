@@ -1,0 +1,9 @@
+Depth Anything V2 Small (ONNX, quantized)
+Source: https://huggingface.co/onnx-community/depth-anything-v2-small
+Revision: 4472b7362082ad9968fee890ca0f1e5aca36b93d
+License: Apache License 2.0
+
+This packaged copy is used locally for monocular depth estimation. The
+application is configured not to download model files or ONNX Runtime modules
+at runtime. The packaged runtime includes the WebView asyncify variant selected
+by Transformers.js 4.x.
